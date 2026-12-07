@@ -17,4 +17,4 @@ Design: **one CLI, JSON in and JSON out, never prompts, machine-readable errors.
 ## Specified, not yet built
 `ed analyze`, `ed propose --policy`, `ed lint`, `ed preview`, `ed look` (frames, edge crops, heatmaps for the agent), `ed diff`, `ed explain`, `ed budget`, and `ed learn` (turns the owner's Premiere edits into regression tests).
 
-Code is in a private repo built by a Grok Build cloud agent; a sanitized public version is on the [roadmap](ROADMAP.md).
+Since Dec 6, 2026 the code is in a private repo built by Grok Build cloud agents (the Dec 5 MVP was built on the box by the Editing bot); a sanitized public version is on the [roadmap](ROADMAP.md).
