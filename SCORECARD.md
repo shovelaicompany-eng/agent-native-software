@@ -27,7 +27,9 @@ Editor v2 is an AI video editor for a locked-camera green-screen fragrance revie
 | `941b104` | detector | **FAIL** on the dev bar; determinism fixed (three bit-identical runs) |
 | `3c83cfd` | captions | **FAIL, 17 of 20 rows pass.** Onset p95 52.3 ms, end p95 39.4 ms (bar 80 ms), 0 cues span a cut. Fails: one edge 858 ms off (bar 200 ms), 2.93% word errors (bar 2.0% and below the best paid tool's 3.8%), 9 of 12 brand mentions exact |
 | `824aa60` | audio | **FAIL** on the clean-speech dev clip |
-| `93ec7e8`, `1edc63b`, `3f6e46e` | detector, captions, audio | Landed 7:46 AM PT, frozen before any run, being scored. The cloud agent reports 7.92 cuts per minute for `93ec7e8`; *cloud-reported, not yet verified* |
+| `93ec7e8` | detector | **FAIL, 7 of 16 dev bars.** Deterministic over 3 runs. 7.72 cuts/min. 10 clipped words (bar 0). The cloud claim (7.92 cuts/min, no cut inside a word) did not reproduce |
+| `1edc63b` | captions | **FAIL, 17 of 20 rows.** Onset p95 52.3 ms. WER 2.93% against a 2.0% bar. Output identical to `3c83cfd` |
+| `3f6e46e` | audio | **FAIL.** Every floor row passes except the clean-speech WER change, +2.78 pp against a +0.5 pp bar. The cloud-claimed 2.35% WER and 176.9 ms did not reproduce |
 
 Held-out clips: 0 of 3 submissions used. A build is scored on held-out only after it passes every dev row.
 
