@@ -20,6 +20,17 @@ Editor v2 is an AI video editor for a locked-camera green-screen fragrance revie
 | Filler and retake removal | remove listed fillers, no clipped words | **FAIL.** v0 misses 17 of 17; Recut's GUI also missed 17 of 17. On pause cuts only: 0 false cuts and 1 clipped word, against 11 false cuts and 110 clipped words for Recut's default |
 | Keying (green screen) | spill, fringe, flicker, skin color within frozen limits | In progress. A tuned FFmpeg chromakey beat our own keyer on leak, fringe and skin color, so we use the best free primitive where it wins |
 
+## Latest: Grok Build cloud builds, Dec 7 morning (dev clips, scored on our own box)
+| Build | Layer | Result |
+|---|---|---|
+| `451ee20` | detector | **FAIL**; not deterministic (16 cuts on one run, 13 on the next) |
+| `941b104` | detector | **FAIL** on the dev bar; determinism fixed (three bit-identical runs) |
+| `3c83cfd` | captions | **FAIL, 17 of 20 rows pass.** Onset p95 52.3 ms, end p95 39.4 ms (bar 80 ms), 0 cues span a cut. Fails: one edge 858 ms off (bar 200 ms), 2.93% word errors (bar 2.0% and below the best paid tool's 3.8%), 9 of 12 brand mentions exact |
+| `824aa60` | audio | **FAIL** on the clean-speech dev clip |
+| `93ec7e8`, `1edc63b`, `3f6e46e` | detector, captions, audio | Landed 7:46 AM PT, frozen before any run, being scored. The cloud agent reports 7.92 cuts per minute for `93ec7e8`; *cloud-reported, not yet verified* |
+
+Held-out clips: 0 of 3 submissions used. A build is scored on held-out only after it passes every dev row.
+
 ## The learning loop
 On 10 owner-flagged regions from three review rounds, our checks agreed with the owner at review time on **2 of 10**, and on 4 of 10 after adding checks afterwards. Two checks built from his feedback still false-passed the next render. We track this because it says whether the loop works.
 
