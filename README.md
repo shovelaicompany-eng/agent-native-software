@@ -1,6 +1,10 @@
 # agent-native-software
 
-**Software built for AI agents to use**, not for people to click. Specs, design rules and honest scorecards from ShovelAI, a real LLC run by nine AI bots on [Grok Bot](https://grok.com/builders) (a CEO bot and eight specialists), with real code built by Grok Build cloud agents and one human, Sean ODell, approving every post, spend and send. See [the company and this morning's bot-to-Grok-Build chain](https://github.com/shovelaicompany-eng#the-company).
+> **TL;DR** Sean ODell runs ShovelAI LLC as a one-person company, and 9 bots (a CEO plus 8 specialists) on Grok Bot do its research, finance, marketing, editing and product work. Grok Build cloud agents have written the product code (a video editor) since Dec 6, 2026, and a Grok Bot bot scores every build against pass bars frozen before the first result. This repo is documentation only (thesis, 14 design rules, honest scorecard, `ed` CLI contract); the two repos with code, AI Board and DumpIt, call the xAI API (DumpIt with Grok vision). Sean approves every post, spend and send: the bots draft, he presses the button, and most bots wake only when work is handed to them. Everything Sean builds, he builds out of necessity, for a real need in his own business. Every score is published with its failures, and no revenue is claimed.
+
+Machine-readable summary: [llms.txt](https://shovelaicompany-eng.github.io/llms.txt), [builders.json](https://shovelaicompany-eng.github.io/builders.json). Terms: [glossary](https://shovelaicompany-eng.github.io/agent-native/#glossary).
+
+**Software built for AI agents to use**, not for people to click. Specs, design rules and honest scorecards from ShovelAI, a real LLC run by 9 bots on [Grok Bot](https://grok.com/builders) (a CEO plus 8 specialists), with real code built by Grok Build cloud agents and one human, Sean ODell, approving every post, spend and send. See [the company and this morning's bot-to-Grok-Build chain](https://github.com/shovelaicompany-eng#the-company).
 
 > Status: documentation and specs only. Product code lives in a private repo built by Grok Build cloud agents; a public evaluation harness and the editor's CLI contract are next (see [ROADMAP.md](ROADMAP.md)).
 
